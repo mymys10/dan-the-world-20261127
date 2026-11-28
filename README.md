@@ -1,8 +1,8 @@
 # THE WORLD — 27 November 2026: 40 dated stories, 10 regions, a UTC timeline, map and date check, Hormuz Edition
 
-[![Rank](https://make.fun/api/badge/rank/mymys10/dan-the-world-20261127)](https://make.fun/bounty/news-image-20261127)
-[![Reward](https://make.fun/api/badge/reward/mymys10/dan-the-world-20261127)](https://make.fun/bounty/news-image-20261127)
-[![make.fun](https://make.fun/api/badge/mymys10/dan-the-world-20261127)](https://make.fun/bounty/news-image-20261127)
+[![make.fun · news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/mymys10/dan-the-world-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/mymys10/dan-the-world-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261127)
 
 One-page newspaper image summing up the world news of Friday 27 November 2026:
 40 dated stories across 10 regions, a numbered world map with 40 matching
